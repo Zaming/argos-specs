@@ -13,10 +13,10 @@ Development of an Android-based Community PUV Proximity Alert App using Kotlin f
 Data Group
 Accounts
 PUV Sightings
-Flags
+Sighting Confirmations
+Sighting Flags
+Moderation Actions
 App Configuration
-Operational Metrics
-Google Sign-In
 
 ## Process List
 Process,Elementary Processes

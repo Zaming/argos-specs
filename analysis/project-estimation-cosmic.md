@@ -13,10 +13,10 @@ Development of an Android-based Community PUV Proximity Alert App using Kotlin f
 Data Group
 Accounts
 PUV Sightings
-Flags
+Sighting Confirmations
+Sighting Flags
+Moderation Actions
 App Configuration
-Operational Metrics
-Google Sign-In
 ## Process List
 Process,Functional Process,Layer,Trigger,User
 Authenticate accounts,Authenticate account session,Back-end,The user requests sign-up sign-in or sign-out,User
@@ -39,7 +39,6 @@ Protect and retain sighting data,Apply retention controls,Back-end,A configured 
 ## Movement List
 Process,Functional Process,Movement,Data Group
 Authenticate accounts,Authenticate account session,Entry,Accounts
-Authenticate accounts,Authenticate account session,Entry,Google Sign-In
 Authenticate accounts,Authenticate account session,Write,Accounts
 Authenticate accounts,Authenticate account session,Exit,Accounts
 Authenticate accounts: Show sign-in error,Present authentication error,Entry,Accounts
@@ -61,30 +60,34 @@ Maintain PUV sightings,Maintain sighting status,Read,PUV Sightings
 Maintain PUV sightings,Maintain sighting status,Write,PUV Sightings
 Maintain PUV sightings,Maintain sighting status,Exit,PUV Sightings
 Maintain PUV sightings: Confirm active sighting,Confirm active sighting,Entry,PUV Sightings
-Maintain PUV sightings: Confirm active sighting,Confirm active sighting,Write,PUV Sightings
-Maintain PUV sightings: Confirm active sighting,Confirm active sighting,Exit,PUV Sightings
-Maintain PUV sightings: Flag misleading sighting,Create sighting flag,Entry,Flags
-Maintain PUV sightings: Flag misleading sighting,Create sighting flag,Write,Flags
-Maintain PUV sightings: Flag misleading sighting,Create sighting flag,Exit,Flags
-Review and moderate sightings,Resolve sighting flags,Entry,Flags
-Review and moderate sightings,Resolve sighting flags,Read,Flags
-Review and moderate sightings,Resolve sighting flags,Write,Flags
-Review and moderate sightings,Resolve sighting flags,Exit,Flags
-Review and moderate sightings: Review flagged sighting,Retrieve flagged sighting,Entry,Flags
-Review and moderate sightings: Review flagged sighting,Retrieve flagged sighting,Read,Flags
-Review and moderate sightings: Review flagged sighting,Retrieve flagged sighting,Exit,Flags
-Review and moderate sightings: Apply guideline action,Apply guideline action,Entry,Flags
-Review and moderate sightings: Apply guideline action,Apply guideline action,Write,Flags
-Review and moderate sightings: Apply guideline action,Apply guideline action,Exit,Flags
+Maintain PUV sightings: Confirm active sighting,Confirm active sighting,Read,PUV Sightings
+Maintain PUV sightings: Confirm active sighting,Confirm active sighting,Entry,Sighting Confirmations
+Maintain PUV sightings: Confirm active sighting,Confirm active sighting,Write,Sighting Confirmations
+Maintain PUV sightings: Confirm active sighting,Confirm active sighting,Exit,Sighting Confirmations
+Maintain PUV sightings: Flag misleading sighting,Create sighting flag,Entry,Sighting Flags
+Maintain PUV sightings: Flag misleading sighting,Create sighting flag,Write,Sighting Flags
+Maintain PUV sightings: Flag misleading sighting,Create sighting flag,Exit,Sighting Flags
+Review and moderate sightings,Resolve sighting flags,Entry,Sighting Flags
+Review and moderate sightings,Resolve sighting flags,Read,Sighting Flags
+Review and moderate sightings,Resolve sighting flags,Write,Moderation Actions
+Review and moderate sightings,Resolve sighting flags,Exit,Sighting Flags
+Review and moderate sightings: Review flagged sighting,Retrieve flagged sighting,Entry,Sighting Flags
+Review and moderate sightings: Review flagged sighting,Retrieve flagged sighting,Read,Sighting Flags
+Review and moderate sightings: Review flagged sighting,Retrieve flagged sighting,Exit,Sighting Flags
+Review and moderate sightings: Apply guideline action,Apply guideline action,Entry,Moderation Actions
+Review and moderate sightings: Apply guideline action,Apply guideline action,Write,Moderation Actions
+Review and moderate sightings: Apply guideline action,Apply guideline action,Exit,Moderation Actions
 Configure and monitor the app,Retrieve administration view,Entry,App Configuration
 Configure and monitor the app,Retrieve administration view,Read,App Configuration
 Configure and monitor the app,Retrieve administration view,Exit,App Configuration
 Configure and monitor the app: Configure essential parameters,Update essential parameters,Entry,App Configuration
 Configure and monitor the app: Configure essential parameters,Update essential parameters,Write,App Configuration
 Configure and monitor the app: Configure essential parameters,Update essential parameters,Exit,App Configuration
-Configure and monitor the app: View operational metrics,Retrieve operational metrics,Entry,Operational Metrics
-Configure and monitor the app: View operational metrics,Retrieve operational metrics,Read,Operational Metrics
-Configure and monitor the app: View operational metrics,Retrieve operational metrics,Exit,Operational Metrics
+Configure and monitor the app: View operational metrics,Retrieve operational metrics,Entry,PUV Sightings
+Configure and monitor the app: View operational metrics,Retrieve operational metrics,Read,PUV Sightings
+Configure and monitor the app: View operational metrics,Retrieve operational metrics,Read,Sighting Confirmations
+Configure and monitor the app: View operational metrics,Retrieve operational metrics,Read,Sighting Flags
+Configure and monitor the app: View operational metrics,Retrieve operational metrics,Exit,PUV Sightings
 Configure and monitor the app: Back up and restore data,Back up or restore data,Entry,App Configuration
 Configure and monitor the app: Back up and restore data,Back up or restore data,Read,App Configuration
 Configure and monitor the app: Back up and restore data,Back up or restore data,Write,App Configuration
