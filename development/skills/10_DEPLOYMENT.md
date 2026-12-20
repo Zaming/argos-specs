@@ -2,7 +2,7 @@
 
 **Purpose:** Release order across components, how each deployable ships and what it needs, tags, and a release checklist. Read before building, tagging, or shipping.
 
-**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: [`argos-specs/git-guidelines.md`](../git-guidelines.md) (Part 2, Release Tags), component repo states/remotes, and absence of CI/CD configs, build artifacts, deployment manifests, or environment definitions. Subrepo HEADs: `argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits. The code wins (see 16).
+**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: [`argos-specs/development/git-guidelines.md`](../git-guidelines.md) (Part 2, Release Tags), component repo states/remotes, and absence of CI/CD configs, build artifacts, deployment manifests, or environment definitions. Subrepo HEADs: `argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits. The code wins (see 16).
 
 ## Current state
 

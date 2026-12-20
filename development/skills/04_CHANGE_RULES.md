@@ -2,7 +2,7 @@
 
 **Purpose:** Lockstep sets, hidden dependencies, high-risk areas, and what to retest. Read before renaming, replacing placeholders, restructuring, or making cross-cutting changes.
 
-**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: [`argos-specs/git-guidelines.md`](../git-guidelines.md), [`argos-specs/business-logic-v1.0.md`](../business-logic-v1.0.md), [`argos-specs/sense-making.md`](../sense-making.md), [`handoff.md`](../../handoff.md), root/component `AGENTS.md` and `README.md` files, and directory/git inspection. Subrepo HEADs: `argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits. The code wins (see 16).
+**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: [`argos-specs/development/git-guidelines.md`](../git-guidelines.md), [`argos-specs/analysis/business-logic-v1.0.md`](../../analysis/business-logic-v1.0.md), [`argos-specs/sense-making.md`](../../sense-making.md), [`handoff.md`](../../../handoff.md), root/component `AGENTS.md` and `README.md` files, and directory/git inspection. Subrepo HEADs: `argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits. The code wins (see 16).
 
 ## Lockstep sets
 
@@ -11,11 +11,11 @@
 
 | # | Location | Token / element to keep in sync | Role |
 |---|---|---|---|
-| 1 | `argos-specs/git-guidelines.md` | `code-name` (scope examples, text), `Code Name`, `Short Code` (`CN`) | Canonical naming guidance for commits/releases/spec scopes |
-| 2 | `argos-specs/git-guidelines.md` | Product prefixes `WCN`, `BCN`, `ACN`, `SCN` and product mapping text (web/api/android/specs) | Tag prefix identity |
-| 3 | `argos-specs/git-guidelines.md` | Feature placeholders `<feature1>`, `<feature2>`, `...` and scope lists | Allowed/expected commit scope vocabulary |
-| 4 | `argos-specs/git-guidelines.md` | Release tag tables and "Next release" lines (currently empty / `*.01.0.001`) | Historical/operational release record |
-| 5 | `argos-specs/business-logic-v1.0.md` | `<Platform>`, `<App/Software Type>`, `<Tech Stack>`, `<Userbase>`, `<Team Name>`, `<Code Name>`, `<short-code>`, descriptions | Product identity in requirements/specs |
+| 1 | `argos-specs/development/git-guidelines.md` | `code-name` (scope examples, text), `Code Name`, `Short Code` (`CN`) | Canonical naming guidance for commits/releases/spec scopes |
+| 2 | `argos-specs/development/git-guidelines.md` | Product prefixes `WCN`, `BCN`, `ACN`, `SCN` and product mapping text (web/api/android/specs) | Tag prefix identity |
+| 3 | `argos-specs/development/git-guidelines.md` | Feature placeholders `<feature1>`, `<feature2>`, `...` and scope lists | Allowed/expected commit scope vocabulary |
+| 4 | `argos-specs/development/git-guidelines.md` | Release tag tables and "Next release" lines (currently empty / `*.01.0.001`) | Historical/operational release record |
+| 5 | `argos-specs/analysis/business-logic-v1.0.md` | `<Platform>`, `<App/Software Type>`, `<Tech Stack>`, `<Userbase>`, `<Team Name>`, `<Code Name>`, `<short-code>`, descriptions | Product identity in requirements/specs |
 | 6 | Root/component `README.md` files | Product name/role descriptions ("Argos", component purpose) | Human-facing identity and boundaries |
 | 7 | Future code/manifests/CI/package IDs (none present yet) | App IDs, package names, service names, env var prefixes | Runtime/build identity |
 
@@ -27,9 +27,9 @@
 
 | # | Location | Coupled elements | Why in lockstep |
 |---|---|---|---|
-| 1 | `argos-specs/business-logic-v1.0.md` | Project Details, User Levels, System Requirements, Required Solution Layers, MVP Features and Access, Notes | Access/features/roles must agree; placeholders (`...`, `xxx`) indicate incomplete definition |
+| 1 | `argos-specs/analysis/business-logic-v1.0.md` | Project Details, User Levels, System Requirements, Required Solution Layers, MVP Features and Access, Notes | Access/features/roles must agree; placeholders (`...`, `xxx`) indicate incomplete definition |
 | 2 | `argos-specs/sense-making.md` | "Read the latest business-logic file" and output path `*-specs/planning/sense-making.csv` | Sense-making depends on current business logic and target folder |
-| 3 | `argos-specs/git-guidelines.md` (spec scope guidance) | `code-name-specs/<feature>` / spec-kind scopes for spec changes | Spec edits should be traceable once committing begins |
+| 3 | `argos-specs/development/git-guidelines.md` (spec scope guidance) | `code-name-specs/<feature>` / spec-kind scopes for spec changes | Spec edits should be traceable once committing begins |
 
 **Change procedure:** when finalizing business logic, update dependent planning artifacts (or mark them stale) and record feature/scope names for 04 #1.  
 *Miss → planning/security/access assumptions diverge from stated requirements; contributors implement against stale placeholders (01, 09, 15).*
@@ -39,8 +39,8 @@
 
 | # | Location | Coupled elements | Why in lockstep |
 |---|---|---|---|
-| 1 | `argos-specs/skills/00_INDEX.md` | Inventory table, reading order, changelog, last-verified dates | Index must reflect actual docs and verification state |
-| 2 | `argos-specs/skills/01`–`16` + `INBOX.md` | Headers (`Purpose`, `Confidence note`), cross-references (`see NN #k`) | Broken/renumbered refs misdirect readers |
+| 1 | `argos-specs/development/skills/00_INDEX.md` | Inventory table, reading order, changelog, last-verified dates | Index must reflect actual docs and verification state |
+| 2 | `argos-specs/development/skills/01`–`16` + `INBOX.md` | Headers (`Purpose`, `Confidence note`), cross-references (`see NN #k`) | Broken/renumbered refs misdirect readers |
 | 3 | `handoff.md` | Required document list and standards | Source contract for generation/refresh |
 
 **Change procedure:** append-only numbering; when adding/updating a doc, update index/changelog/confidence and fix cross-references.  

@@ -22,9 +22,9 @@
 
 Add what surprised you to [INBOX.md](INBOX.md).
 
-### Recipe 2 — Execute or refresh skills documents (`argos-specs/skills/`)
+### Recipe 2 — Execute or refresh skills documents (`argos-specs/development/skills/`)
 **Use when:** running `handoff.md`, onboarding knowledge, or fixing stale guidance. Guards: 04 #3, 16 #1-#2.
-1. Read [`handoff.md`](../../handoff.md) and required context files (root/custom instructions; component/spec docs as applicable).
+1. Read [`handoff.md`](../../../handoff.md) and required context files (root/custom instructions; component/spec docs as applicable).
 2. Investigate current state: file tree, manifests/configs, git logs/remotes/branches per component, and any CI/tests (05). *Miss → documenting assumptions instead of evidence.*
 3. Create/update `NN_TOPIC.md` files and `INBOX.md` without renumbering; include required headers and concrete evidence.
 4. Update [00_INDEX.md](00_INDEX.md) inventory, reading guidance, and append changelog entry. *Miss → navigation and freshness become misleading (04 #3).*
@@ -46,7 +46,7 @@ Add what surprised you to [INBOX.md](INBOX.md).
 **Use when:** committing, branching, tagging, or inspecting history. Guards: 01 boundaries, 03 commit rules, 04 hidden dependencies, 10.
 1. Identify the correct component repo and `cd`/use `git -C <component>` explicitly. *Miss → commit/tag in wrong repo (05 symptom).*
 2. Check state: `git -C <component> status`, `log --oneline -n`, `remote -v`, `branch -a`.
-3. For commits, follow `argos-specs/git-guidelines.md` scope/summary/body/ref rules and policy constraints (03). *Miss → noncompliant history.*
+3. For commits, follow `argos-specs/development/git-guidelines.md` scope/summary/body/ref rules and policy constraints (03). *Miss → noncompliant history.*
 4. For tags/releases, follow timing and format rules in 10 and guidelines; never retag existing tags. *Miss → invalid release chronology/identifiers.*
 5. Because `argos-specs` currently has no commits, confirm intended first-commit content before creating history. *Miss → accidental initial commit of wrong files.*
 

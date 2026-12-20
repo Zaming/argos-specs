@@ -12,11 +12,11 @@
 
 | Component | Path | Observed role (source) | Git state (verified) | Owns (inferred/pending) |
 |---|---|---|---|---|
-| Workspace root | [`/`](../../) | Local container for handoff and component folders (`handoff.md`, `AGENTS.md`) | Not a git repository | Cross-component coordination only; no shared build/runtime observed |
-| API | [`argos-api/`](../../argos-api/) | "The back-end web application that is used to  communicates between the database API and the  web/Android clients for Argos." ([`argos-api/README.md`](../../argos-api/README.md), text as-is) | `main` @ `c348c54`, remote `origin` `git@github.com:Zaming/argos-api.git` | Server-side behavior, persistence access, client-facing contracts (not present) |
-| Web | [`argos-web/`](../../argos-web/) | "Frontend web application for Argos" ([`argos-web/README.md`](../../argos-web/README.md)) | `main` @ `0a5d9ec`, remote `origin` `git@github.com:Zaming/argos-web.git` | Browser UI/client behavior (not present) |
-| Android | [`argos-android/`](../../argos-android/) | "The Android application for Argos." ([`argos-android/README.md`](../../argos-android/README.md)) | `main` @ `0ac5e0e`, remote `origin` `git@github.com:Zaming/argos-android.git` | Mobile UI/client behavior (not present) |
-| Specs | [`argos-specs/`](../../argos-specs/) | "Contains the product ecosystem specifications for Argos." ([`argos-specs/README.md`](../../argos-specs/README.md)) | No commits on `main`, remote `origin` `git@github.com:Zaming/argos-specs.git` | Requirements, conventions, planning artifacts (templates present) |
+| Workspace root | [`/`](../../../) | Local container for handoff and component folders (`handoff.md`, `AGENTS.md`) | Not a git repository | Cross-component coordination only; no shared build/runtime observed |
+| API | [`argos-api/`](../../../argos-api/) | "The back-end web application that is used to  communicates between the database API and the  web/Android clients for Argos." ([`argos-api/README.md`](../../../argos-api/README.md), text as-is) | `main` @ `c348c54`, remote `origin` `git@github.com:Zaming/argos-api.git` | Server-side behavior, persistence access, client-facing contracts (not present) |
+| Web | [`argos-web/`](../../../argos-web/) | "Frontend web application for Argos" ([`argos-web/README.md`](../../../argos-web/README.md)) | `main` @ `0a5d9ec`, remote `origin` `git@github.com:Zaming/argos-web.git` | Browser UI/client behavior (not present) |
+| Android | [`argos-android/`](../../../argos-android/) | "The Android application for Argos." ([`argos-android/README.md`](../../../argos-android/README.md)) | `main` @ `0ac5e0e`, remote `origin` `git@github.com:Zaming/argos-android.git` | Mobile UI/client behavior (not present) |
+| Specs | [`argos-specs/`](../../../argos-specs/) | "Contains the product ecosystem specifications for Argos." ([`argos-specs/README.md`](../../../argos-specs/README.md)) | No commits on `main`, remote `origin` `git@github.com:Zaming/argos-specs.git` | Requirements, conventions, planning artifacts (templates present) |
 
 ## Data flows (end to end)
 
@@ -24,7 +24,7 @@
 |---|---|---|
 | Web client → API → data store | Not implemented | No routes, clients, schemas, or manifests found in `argos-web/` or `argos-api/`. README states intended communication role. |
 | Android client → API → data store | Not implemented | No app code/manifests/build files found in `argos-android/` or `argos-api/`. |
-| Authentication (Google Sign-In) | Specified as requirement, not implemented | [`argos-specs/business-logic-v1.0.md`](../business-logic-v1.0.md) System Requirement #1; no auth code/config found. |
+| Authentication (Google Sign-In) | Specified as requirement, not implemented | [`argos-specs/analysis/business-logic-v1.0.md`](../../analysis/business-logic-v1.0.md) System Requirement #1; no auth code/config found. |
 | Specs → implementation | Manual/informal (inferred) | `argos-specs/` contains templates/guidelines; no traceability links or generated artifacts observed. *Miss → implementation diverges from spec without detection (no tests/contracts/checklists enforced).* |
 
 ## Hard boundaries
@@ -46,7 +46,7 @@
 
 ### Decision: Initialize with placeholder specs and AGENTS stubs (date unknown, author unknown)
 **Status:** accepted (observed)  
-**Context:** `argos-specs/business-logic-v1.0.md` is a template with `<...>` placeholders; `AGENTS.md` files are empty; `git-guidelines.md` is detailed but contains generic placeholders (e.g. `code-name`, `<feature1>`).  
+**Context:** `argos-specs/analysis/business-logic-v1.0.md` is a template with `<...>` placeholders; `AGENTS.md` files are empty; `git-guidelines.md` is detailed but contains generic placeholders (e.g. `code-name`, `<feature1>`).  
 **Choice:** Commit/preserve scaffolding and policy templates before implementation details exist.  
 **Alternatives:** Wait for concrete project identity/architecture before adding docs (not chosen).  
 **Consequences:** Faster onboarding for process, but high drift risk until placeholders are resolved and code appears (04, 15). Skills must label confidence carefully (16 #2).
@@ -63,7 +63,7 @@
 
 | Rank | Debt | Evidence | Impact | First mitigation |
 |---|---|---|---|---|
-| 1 | Project identity/placeholders unresolved (`code-name`, product prefixes, feature names, business-logic fields) | [`argos-specs/git-guidelines.md`](../git-guidelines.md), [`argos-specs/business-logic-v1.0.md`](../business-logic-v1.0.md) | Commits/tags/specs become inconsistent or meaningless; downstream docs copy wrong names. *Miss → rework across repos and invalid release identifiers.* | Define canonical names once, then apply lockstep updates (04 #1, #2). |
+| 1 | Project identity/placeholders unresolved (`code-name`, product prefixes, feature names, business-logic fields) | [`argos-specs/development/git-guidelines.md`](../git-guidelines.md), [`argos-specs/analysis/business-logic-v1.0.md`](../../analysis/business-logic-v1.0.md) | Commits/tags/specs become inconsistent or meaningless; downstream docs copy wrong names. *Miss → rework across repos and invalid release identifiers.* | Define canonical names once, then apply lockstep updates (04 #1, #2). |
 | 2 | No implemented architecture/code/contracts | Empty component dirs except stubs/`.git`; no manifests/routes/schema/tests | Cannot validate flows, boundaries, or quality gates. | Record decisions in 01 as they are made; add minimal manifests/CI/tests per component when implementation starts (10, 11). |
 | 3 | No root git history and fragmented component histories | Root `git status` fails as non-repo; subrepos at initial/no commits | Hard to audit workspace-level changes and cross-repo coordination. | Decide and document workspace versioning/release coordination strategy (10, 14). |
 | 4 | Skills freshness risk in a fast-changing bootstrap phase | Initial skills generation, scaffold state | Stale guidance can mislead as soon as code is added. | Refresh after first real commits/decisions; process `INBOX.md` (00, 14). |

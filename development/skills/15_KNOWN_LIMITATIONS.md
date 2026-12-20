@@ -2,13 +2,13 @@
 
 **Purpose:** Gaps ordered by how likely they are to surprise contributors: drift, deferred features, architectural constraints, security weaknesses, bugs, and redesign candidates. Read to calibrate expectations and plan work.
 
-**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: empty/minimal component contents, template docs (`argos-specs/business-logic-v1.0.md`, `git-guidelines.md`, `sense-making.md`), empty `AGENTS.md` files, separate git repos (api/web/android initial commits; specs no commits), and absence of manifests/code/tests/CI. The code wins (see 16).
+**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: empty/minimal component contents, template docs (`argos-specs/analysis/business-logic-v1.0.md`, `git-guidelines.md`, `sense-making.md`), empty `AGENTS.md` files, separate git repos (api/web/android initial commits; specs no commits), and absence of manifests/code/tests/CI. The code wins (see 16).
 
 ## Gaps likely to surprise (ordered)
 
 | Rank | Limitation | Type | Evidence | Impact / Miss → surprise |
 |---|---|---|---|---|
-| 1 | Project identity and process tokens are placeholders (`code-name`, `CN`, prefixes usage context, `<feature*>`, business-logic fields) | Drift / incomplete definition | `argos-specs/git-guidelines.md`, `argos-specs/business-logic-v1.0.md` | Contributors may produce inconsistent scopes/tags/specs or treat templates as final. *Miss → rework and invalid release history (04 #1, #2).* |
+| 1 | Project identity and process tokens are placeholders (`code-name`, `CN`, prefixes usage context, `<feature*>`, business-logic fields) | Drift / incomplete definition | `argos-specs/development/git-guidelines.md`, `argos-specs/analysis/business-logic-v1.0.md` | Contributors may produce inconsistent scopes/tags/specs or treat templates as final. *Miss → rework and invalid release history (04 #1, #2).* |
 | 2 | No implemented application/runtime behavior in any component | Deferred feature / architectural incompleteness | Only `README.md`, `AGENTS.md`, `.git/` in `argos-api/web/android`; specs has docs only | Questions about API/DB/UI behavior cannot be answered from code. *Miss → assumptions leak into implementation and docs (01, 07, 08).* |
 | 3 | Root is not a git repo; components are separate repos with minimal history | Architectural constraint / coordination gap | Root git commands fail; subrepos at initial/no commits with distinct remotes | Easy to run git commands in wrong context; no unified workspace audit trail. *Miss → lost or misplaced commits/tags (05, 10).* |
 | 4 | No automated validation (lint/build/test/CI/hooks) | Quality/process gap | No manifests, test files, workflows, or active hooks found | Conformance (style, commits, releases, behavior) is manual only. *Miss → regressions and policy drift unnoticed (03, 11, 10).* |
@@ -20,9 +20,9 @@
 
 | Item | Source | Status |
 |---|---|---|
-| Google Sign-In integration | `argos-specs/business-logic-v1.0.md` System Requirement #1 | Not implemented (no code/config) |
-| System requirements #2–#7 and MVP feature/access details | `argos-specs/business-logic-v1.0.md` | Placeholder/unspecified |
-| User-level-specific capabilities (A–E) beyond template descriptions | `argos-specs/business-logic-v1.0.md` | Undefined/unenforced |
+| Google Sign-In integration | `argos-specs/analysis/business-logic-v1.0.md` System Requirement #1 | Not implemented (no code/config) |
+| System requirements #2–#7 and MVP feature/access details | `argos-specs/analysis/business-logic-v1.0.md` | Placeholder/unspecified |
+| User-level-specific capabilities (A–E) beyond template descriptions | `argos-specs/analysis/business-logic-v1.0.md` | Undefined/unenforced |
 
 ## Architectural constraints (current)
 

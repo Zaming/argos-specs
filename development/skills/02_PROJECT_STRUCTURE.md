@@ -44,7 +44,7 @@ argos-ecosystem/                     # Workspace root (NOT a git repo). Holds ha
 | Web UI/client implementation | `argos-web/` | `argos-api/`, `argos-android/`, `argos-specs/` | Separate deployable/client concerns (01). *Miss → build/release coupling across wrong repo.* |
 | Android UI/client implementation | `argos-android/` | `argos-api/`, `argos-web/`, `argos-specs/` | Separate platform/toolchain and release flow (01, 10). |
 | Product/spec/process documentation | `argos-specs/` (topic-appropriate files/folders) | Buried only in component READMEs if it defines ecosystem-wide rules | Specs repo is the declared home for ecosystem specifications ([`argos-specs/README.md`](../README.md)). *Miss → contributors follow divergent copies.* |
-| Skills/operational knowledge for maintainers | `argos-specs/skills/` (`NN_TOPIC.md`, `INBOX.md`) | Ad-hoc notes outside tracked docs without promotion path | Handoff requires durable, refreshable skills (00). |
+| Skills/operational knowledge for maintainers | `argos-specs/development/skills/` (`NN_TOPIC.md`, `INBOX.md`) | Ad-hoc notes outside tracked docs without promotion path | Handoff requires durable, refreshable skills (00). |
 | Secrets, credentials, private keys, `.env` values | Never committed; use secret stores/env injection (when defined) | Any file in this workspace, including docs | Security/privacy and incident risk (09, handoff "No secrets"). *Miss → credential leakage and rotation burden.* |
 | Generated caches/build outputs (future) | Component-local ignored paths (once `.gitignore` exists) | Committed source/spec docs | Pollutes history and creates noisy diffs; none defined yet. |
 
@@ -53,9 +53,9 @@ argos-ecosystem/                     # Workspace root (NOT a git repo). Holds ha
 | Pattern | Meaning | Evidence | Confidence |
 |---|---|---|---|
 | `argos-<component>/` | Ecosystem component boundary (`api`, `web`, `android`, `specs`) | Top-level directory names and READMEs | Verified |
-| `NN_TOPIC.md` in `argos-specs/skills/` | Ordered skills document with stable numeric ID; append-only numbering on refresh | `handoff.md` "The documents" | Verified (convention required) |
-| `business-logic-v1.0.md` | Versioned business-logic/spec snapshot naming attempt | `argos-specs/business-logic-v1.0.md` | Verified as filename; semantics inferred |
-| Commit/release prefixes `WCN/BCN/ACN/SCN`, scopes `code-name-*` | Intended product/version identity tokens | `argos-specs/git-guidelines.md` (templates/placeholders) | Inferred/templated; canonical values not resolved (04 #1) |
+| `NN_TOPIC.md` in `argos-specs/development/skills/` | Ordered skills document with stable numeric ID; append-only numbering on refresh | `handoff.md` "The documents" | Verified (convention required) |
+| `business-logic-v1.0.md` | Versioned business-logic/spec snapshot naming attempt | `argos-specs/analysis/business-logic-v1.0.md` | Verified as filename; semantics inferred |
+| Commit/release prefixes `WCN/BCN/ACN/SCN`, scopes `code-name-*` | Intended product/version identity tokens | `argos-specs/development/git-guidelines.md` (templates/placeholders) | Inferred/templated; canonical values not resolved (04 #1) |
 | `AGENTS.md` per component/root | Local agent/contributor instructions hook | Present in all components and root (currently empty) | Verified as files; content pending |
 
 ## Structure gaps to resolve before scaling

@@ -11,7 +11,7 @@
 | Application/runtime logs | N/A (no implemented apps/services) | Not present. *Miss → debugging must rely on git state, file inspection, and command output until runtime logging exists.* |
 | Build/test/CI logs | N/A (no build/test/CI configs) | Not present. |
 | Git history (per component) | `argos-api/.git`, `argos-web/.git`, `argos-android/.git`, `argos-specs/.git` | Present; histories are minimal/empty (see symptoms below). |
-| Skills/spec evidence | `argos-specs/*.md`, `argos-specs/skills/*.md`, component `README.md`/`AGENTS.md` | Present; many placeholders/templates. |
+| Skills/spec evidence | `argos-specs/*.md`, `argos-specs/development/skills/*.md`, component `README.md`/`AGENTS.md` | Present; many placeholders/templates. |
 
 ## Symptom → causes → diagnostics
 
@@ -59,7 +59,7 @@ Get-ChildItem argos-specs\planning -Force 2>&1
 *Miss → creating duplicate structures in wrong locations; confirm intended home per 02/04 before adding files.*
 
 ### Symptom: Inconsistent project identity (e.g. `code-name`, `CN`, `<feature1>`, `<Team Name>`)
-**Where observed:** `argos-specs/git-guidelines.md`, `argos-specs/business-logic-v1.0.md`.  
+**Where observed:** `argos-specs/development/git-guidelines.md`, `argos-specs/analysis/business-logic-v1.0.md`.  
 **Likely causes:**
 1. Templates not yet customized (verified).
 2. Partial manual replacement.

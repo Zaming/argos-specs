@@ -351,7 +351,7 @@ CREATE INDEX IF NOT EXISTS idx_note_workspace ON note (workspace_uuid);
 
 ## 10. Schema file versioning (`db-schema/`)
 
-Schema artifacts in `*-specs/db-schema/` follow two versioning paths from the same baseline:
+Schema artifacts in `*-specs/design/db-schema/` follow two versioning paths from the same baseline:
 
 - **Forward migrations** bump the patch segment: `v1.0.0 -> v1.0.1 -> v1.0.2 -> ...`
   Use this when a developer or AI agent adds or alters tables/columns/indexes as incremental,

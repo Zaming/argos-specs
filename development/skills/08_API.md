@@ -19,7 +19,7 @@ Unknown / not defined. *Miss → clients implement ad-hoc parsing and error hand
 |---|---|---|---|---|
 | — | — | — | — | No routes implemented |
 
-**Spec intent (template, not verified implementation):** `argos-specs/business-logic-v1.0.md` requires Google Sign-In integration (System Requirement #1) and lists feature/access placeholders. *Miss → assuming auth/authorization exists because it is mentioned in a template.*
+**Spec intent (template, not verified implementation):** `argos-specs/analysis/business-logic-v1.0.md` requires Google Sign-In integration (System Requirement #1) and lists feature/access placeholders. *Miss → assuming auth/authorization exists because it is mentioned in a template.*
 
 ## How to add an endpoint (future procedure template)
 

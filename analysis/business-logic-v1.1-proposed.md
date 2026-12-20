@@ -1,6 +1,6 @@
 # Business Logic v1.1 (Proposed)
 
-> Proposed MVP-focused revision of [business-logic-v1.0.md](C:/Users/caduy/Documents/SoftEng1/argos-ecosystem/argos-specs/business-logic-v1.1-proposed.md source baseline: `argos-specs/business-logic-v1.0.md`) for a faster time-to-market. This proposal realigns the specification to the stated product concept, closes MVP-completeness gaps, and explicitly defers non-essential capabilities.
+> Proposed MVP-focused revision of [business-logic-v1.0.md](business-logic-v1.0.md) for a faster time-to-market. This proposal realigns the specification to the stated product concept, closes MVP-completeness gaps, and explicitly defers non-essential capabilities.
 
 ## 1. Positioning (strengthened)
 

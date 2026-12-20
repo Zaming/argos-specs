@@ -2,7 +2,7 @@
 
 **Purpose:** Commenting intent, tooling status, naming/error/logging guidance (current and pending), commit conventions, preferred/anti-patterns. Read before writing code or docs.
 
-**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence sources: [`argos-specs/git-guidelines.md`](../git-guidelines.md), [`handoff.md`](../../handoff.md), component `README.md` files, empty `AGENTS.md` files, and absence of code/manifests/linters/tests in all components. Subrepo HEADs: `argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits. The code wins (see 16).
+**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence sources: [`argos-specs/development/git-guidelines.md`](../git-guidelines.md), [`handoff.md`](../../../handoff.md), component `README.md` files, empty `AGENTS.md` files, and absence of code/manifests/linters/tests in all components. Subrepo HEADs: `argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits. The code wins (see 16).
 
 ## Comment philosophy (the why, at the line)
 
@@ -27,8 +27,8 @@
 |---|---|---|---|
 | Component folders | `argos-api`, `argos-web`, `argos-android`, `argos-specs` | Workspace layout (02) | Stable component identity. |
 | Skills docs | `NN_TOPIC.md`, stable numbering, `INBOX.md` | `handoff.md` | Append, never renumber on refresh (00). |
-| Commit scopes (documented) | Prefer `code-name-api/<feature>:`, `code-name-web/<feature>:`, `code-name-app/<feature>:`, `code-name-specs/<feature>:`, or product-level/general scopes as defined | [`argos-specs/git-guidelines.md`](../git-guidelines.md) | **Placeholders unresolved:** `code-name`, `<feature1>/<feature2>`; app prefix text uses `code-name-app` for Android (verify before use). *Miss → ambiguous history and wrong release mapping (04 #1).* |
-| Release tags (documented) | `<prefix>.0X.Y.00Z` with product prefixes `WCN/BCN/ACN/SCN` and pre-release suffixes `a/b/rc` (+iteration) | [`argos-specs/git-guidelines.md`](../git-guidelines.md) Part 2 | Tag tables are empty; "next release" baselines shown as `*.01.0.001`. *Miss → out-of-order or invalid tags (04 #2, 10).* |
+| Commit scopes (documented) | Prefer `code-name-api/<feature>:`, `code-name-web/<feature>:`, `code-name-app/<feature>:`, `code-name-specs/<feature>:`, or product-level/general scopes as defined | [`argos-specs/development/git-guidelines.md`](../git-guidelines.md) | **Placeholders unresolved:** `code-name`, `<feature1>/<feature2>`; app prefix text uses `code-name-app` for Android (verify before use). *Miss → ambiguous history and wrong release mapping (04 #1).* |
+| Release tags (documented) | `<prefix>.0X.Y.00Z` with product prefixes `WCN/BCN/ACN/SCN` and pre-release suffixes `a/b/rc` (+iteration) | [`argos-specs/development/git-guidelines.md`](../git-guidelines.md) Part 2 | Tag tables are empty; "next release" baselines shown as `*.01.0.001`. *Miss → out-of-order or invalid tags (04 #2, 10).* |
 
 ## Error handling and logging
 

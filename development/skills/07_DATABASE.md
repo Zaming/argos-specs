@@ -24,7 +24,7 @@
 ## Cross-component implications (inferred, pending verification)
 
 - `argos-api` README implies mediation between clients and data; when implemented, DB contracts will become a lockstep dependency with API and possibly client expectations (01, 04, 08).
-- `argos-specs/business-logic-v1.0.md` includes "Security and privacy by design..." as a required solution layer (template text); any future schema must encode retention/protection decisions explicitly (09). *Miss → noncompliant data handling discovered late.*
+- `argos-specs/analysis/business-logic-v1.0.md` includes "Security and privacy by design..." as a required solution layer (template text); any future schema must encode retention/protection decisions explicitly (09). *Miss → noncompliant data handling discovered late.*
 
 ## Verification checklist (when first DB work lands)
 

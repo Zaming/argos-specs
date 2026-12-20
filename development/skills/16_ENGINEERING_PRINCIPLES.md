@@ -2,7 +2,7 @@
 
 **Purpose:** Numbered, quotable rules for working in this ecosystem, each with reasoning, evidence, and source. Read to resolve tradeoffs consistently; later principles are appended after the final rule.
 
-**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: [`handoff.md`](../../handoff.md), observed workspace/repo state (`argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits; root not a git repo), and template/policy docs in `argos-specs/`. The code wins (see rule 8).
+**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: [`handoff.md`](../../../handoff.md), observed workspace/repo state (`argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits; root not a git repo), and template/policy docs in `argos-specs/`. The code wins (see rule 8).
 
 ## Principles
 
@@ -18,7 +18,7 @@
 
 ### 3. "Treat placeholders as debt, not decisions."
 - **Reasoning:** Template tokens look authoritative but do not encode real choices; copying them forward creates systemic drift.
-- **Evidence:** `argos-specs/git-guidelines.md` (`code-name`, `<feature*>`, empty tag tables) and `argos-specs/business-logic-v1.0.md` (`<...>`, `...`, `xxx`) remain unresolved (04 #1, #2, 15).
+- **Evidence:** `argos-specs/development/git-guidelines.md` (`code-name`, `<feature*>`, empty tag tables) and `argos-specs/analysis/business-logic-v1.0.md` (`<...>`, `...`, `xxx`) remain unresolved (04 #1, #2, 15).
 - **Source:** Verified file contents in `argos-specs/`; 04 lockstep analysis.
 
 ### 4. "Work in the right repository context every time."
@@ -44,4 +44,4 @@
 ### 8. "Trust the code over any document, including this one."
 - **Reasoning:** Documents can lag reality; executable/configured behavior and repository state are the final authority for what the system does.
 - **Evidence:** Entire skills set is generated from a scaffold snapshot with explicit confidence notes and known limitations; future changes will invalidate parts of these docs unless refreshed (00, 15).
-- **Source:** `handoff.md` (Standards, The documents); core safety rule for all skills in `argos-specs/skills/`.
+- **Source:** `handoff.md` (Standards, The documents); core safety rule for all skills in `argos-specs/development/skills/`.

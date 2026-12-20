@@ -1,7 +1,7 @@
 -- Argos MVP database schema (Supabase PostgreSQL) - full snapshot v1.0.0
 -- Idempotent: safe to run on an empty database and re-runnable where IF NOT EXISTS applies.
 --
--- Conventions (see db-design-choices.md):
+-- Conventions (see ../db-design-choices.md):
 --   * Server-only `id bigint GENERATED ALWAYS AS IDENTITY` is the primary key for indexing/ordering only.
 --     It never leaves the server and is never used as a foreign key.
 --   * `uuid` is the global identity for every row (minted by the creating client where applicable).

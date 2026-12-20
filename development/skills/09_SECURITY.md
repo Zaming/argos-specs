@@ -2,7 +2,7 @@
 
 **Purpose:** Threat model, authentication, authorization layers, secrets handling, injection surfaces, debug gates, accepted gaps, and a change checklist. Read before implementing auth, data handling, or external interfaces.
 
-**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: [`argos-specs/business-logic-v1.0.md`](../business-logic-v1.0.md) (template), `handoff.md` ("No secrets"), absence of code/config/infra in components, and git remote URLs observed locally. Subrepo HEADs: `argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits. The code wins (see 16).
+**Confidence note:** Verified against workspace snapshot on 2026-11-22T02:28:19+08:00. Evidence: [`argos-specs/analysis/business-logic-v1.0.md`](../../analysis/business-logic-v1.0.md) (template), `handoff.md` ("No secrets"), absence of code/config/infra in components, and git remote URLs observed locally. Subrepo HEADs: `argos-api` `c348c54`, `argos-web` `0a5d9ec`, `argos-android` `0ac5e0e`, `argos-specs` no commits. The code wins (see 16).
 
 ## Current state
 
@@ -20,7 +20,7 @@
 
 ## Authentication
 
-- **Specified intent (template):** "The app shall allow the users to authenticate using Google Sign-In integration." ([`argos-specs/business-logic-v1.0.md`](../business-logic-v1.0.md), System Requirements #1).
+- **Specified intent (template):** "The app shall allow the users to authenticate using Google Sign-In integration." ([`argos-specs/analysis/business-logic-v1.0.md`](../../analysis/business-logic-v1.0.md), System Requirements #1).
 - **Verified implementation:** none.
 - *Miss → treating requirement text as shipped capability; document actual provider config, token validation, session handling, and logout/revocation once implemented (08, 04).*
 
